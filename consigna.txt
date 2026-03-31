@@ -1,0 +1,21 @@
+1.Con este codigo modificarlo para que nos pida autenticarnos y nos deje el nombre
+del usuario con su mensaje
+camila: hola
+maca: hola
+---- ale se unio al chat----
+ale : Hola ¿Como va?
+maca : bien
+----maca salio del chat-----
+
+
+2.Trabajando con el repositorio de los productos ,aplicar nuevos productos mediante el formulario que dice quien los agrego
+
+Galletitas $2000  fue agregado por el admin
+
+
+3.Aplicar hbs.
+
+
+4.Utilizar el repositorio del contador y modificarlo para que disminuya el contador con otro boton.
+
++1 -1
